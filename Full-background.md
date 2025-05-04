@@ -209,10 +209,6 @@ end trimText
 
 Instructions:
 
-Creating setup instructions for Logic Pro and Apple Shortcut
-The user is asking for easy-to-follow instructions on setting up a Logic Pro Scripter script and an Apple Shortcut. They want specific guidance on how to map key commands in Logic, particularly for triggering the Apple Shortcut with Command + Option + Control + Space. Additionally, I should explain how to cancel this key combination in Logic to avoid conflicts. I’ll go ahead and create clear, step-by-step instructions for this setup, keeping it simple and straightforward.
-Providing setup instructions for Scripter and Apple Shortcut
-To set up the Logic Pro Scripter plugin:
 1. Open a software instrument track and select Scripter in the MIDI FX slot.
 2. Replace the existing script with the provided code.
 3. Enable timing info by setting var NeedsTimingInfo = true and ensuring the plugin settings have "Receive Timing" enabled.
